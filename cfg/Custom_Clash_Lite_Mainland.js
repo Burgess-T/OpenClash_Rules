@@ -206,7 +206,7 @@ function main(config, profileName) {
     'GEOIP,google,🇬 谷歌服务,no-resolve',
     'GEOSITE,category-ai-!cn,🤖 AI服务',
     'GEOSITE,steam,🎮 Steam',
-    'GEOSITE,category-games,🎮 游戏平台',
+    'GEOSITE,category-games-!cn,🎮 游戏平台',
     'GEOSITE,meta,🇺🇸 美国',
     'GEOSITE,bahamut,🇹🇼 台湾',
     'GEOSITE,category-scholar-!cn,🎓 学术期刊',
